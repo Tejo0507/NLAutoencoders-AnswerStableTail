@@ -1,0 +1,27 @@
+name: Research or reproducibility question
+description: Ask about the method, a result or reproducing a run.
+body:
+- type: markdown
+  attributes:
+    value: Remove access tokens, private paths, personal data and restricted model or dataset content before posting.
+- type: textarea
+  id: question
+  attributes:
+    label: Question
+    description: What are you trying to understand or reproduce?
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Relevant context
+    description: Point to the result, README section, stage or configuration you are asking about.
+  validations:
+    required: true
+- type: textarea
+  id: attempt
+  attributes:
+    label: What have you tried?
+    description: For reproduction questions, include the command and what you observed, if available.
+  validations:
+    required: false
