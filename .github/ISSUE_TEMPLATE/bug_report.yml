@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a failure or unexpected pipeline result.
+body:
+- type: markdown
+  attributes:
+    value: Remove access tokens, private paths, personal data and restricted model or dataset content before posting.
+- type: textarea
+  id: observed
+  attributes:
+    label: What happened?
+    description: Include the failing stage and a short error excerpt.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What did you expect?
+    description: Describe the expected output or behavior.
+  validations:
+    required: true
+- type: textarea
+  id: command
+  attributes:
+    label: Command
+    description: Include the exact command with --config, --set and any stage or resume options. Redact secrets.
+  validations:
+    required: true
+- type: input
+  id: config
+  attributes:
+    label: Configuration
+    description: Which --config value did you use? For a custom configuration, summarize the changes.
+  validations:
+    required: true
+- type: input
+  id: run
+  attributes:
+    label: Run ID
+    description: Copy the directory name under runs/ if a run started.
+  validations:
+    required: false
+- type: input
+  id: hash
+  attributes:
+    label: Configuration hash
+    description: Copy config_hash from runs/<run_id>/manifest.json. If the run failed before writing a manifest,
+      enter unavailable.
+  validations:
+    required: true
+- type: input
+  id: os
+  attributes:
+    label: Operating system
+    description: Include version and architecture.
+  validations:
+    required: true
+- type: input
+  id: python
+  attributes:
+    label: Python version
+    description: Paste the output of python --version.
+  validations:
+    required: true
+- type: dropdown
+  id: gpu
+  attributes:
+    label: Did this run use a GPU?
+    options:
+    - Yes, GPU
+    - No, CPU only
+    - Unknown or failed before initialization
+  validations:
+    required: true
+- type: input
+  id: hardware
+  attributes:
+    label: GPU details
+    description: If applicable, include the GPU model and CUDA version.
+  validations:
+    required: false
