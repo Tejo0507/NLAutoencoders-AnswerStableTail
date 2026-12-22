@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+- name: Setup and pipeline guide
+  url: https://github.com/Tejo0507/NLAutoencoders-AnswerStableTail#readme
+  about: Check requirements, installation and commands before opening an issue.
+- name: Current research results
+  url: https://github.com/Tejo0507/NLAutoencoders-AnswerStableTail#result
+  about: Review the reported findings and limitations in the current README.
